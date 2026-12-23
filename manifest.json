@@ -1,0 +1,13 @@
+{
+  "name": "Soft Nest",
+  "short_name": "Soft Nest",
+  "description": "A quiet, warm room that stays lit for you.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F1E8",
+  "theme_color": "#EFE6DA",
+  "orientation": "portrait",
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

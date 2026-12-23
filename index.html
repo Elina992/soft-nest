@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#EFE6DA" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Soft Nest" />
+  <link rel="apple-touch-icon" href="icon-192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <title>Soft Nest</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="mode-lamp">
+  <div class="ambient-layer" id="ambientLayer"></div>
+
+  <main class="shell">
+    <header class="topbar">
+      <span class="brand">soft nest</span>
+      <div class="mode-pills" aria-label="Atmosphere">
+        <button class="pill active" data-mode="lamp">Lamp</button>
+        <button class="pill" data-mode="rain">Rain</button>
+        <button class="pill" data-mode="fire">Fire</button>
+        <button class="pill" data-mode="night">Night</button>
+      </div>
+    </header>
+
+    <!-- HOME VIEW -->
+    <section id="view-nest" class="view active">
+      <div class="companion-stage" id="companionStage">
+        <p class="whisper" id="whisperText">I’m glad you’re here.</p>
+        <div class="glow-halo"></div>
+        <div class="companion" id="companion" role="button" tabindex="0" aria-label="Gentle companion">
+          <div class="ear left"></div>
+          <div class="ear right"></div>
+          <div class="face">
+            <span class="eye"></span>
+            <span class="eye"></span>
+          </div>
+          <div class="blush left"></div>
+          <div class="blush right"></div>
+        </div>
+      </div>
+
+      <div class="home-actions">
+        <button class="comfort-btn" id="lonelyBtn">I’m feeling lonely</button>
+        <button class="soft-link" id="openCheckinBtn">How is your heart today?</button>
+      </div>
+    </section>
+
+    <!-- RITUALS VIEW -->
+    <section id="view-rituals" class="view">
+      <h2 class="section-title">Little things to sit beside</h2>
+      <div class="card-grid">
+        <button class="card" id="waterPlantBtn">
+          <span class="card-emoji" id="plantEmoji">🌱</span>
+          <span class="card-title">Tiny Sprout</span>
+          <span class="card-sub" id="plantSub">Give it a gentle mist</span>
+        </button>
+        <button class="card" id="kindLetterBtn">
+          <span class="card-emoji">✉️</span>
+          <span class="card-title">Kind Letter</span>
+          <span class="card-sub">Open a quiet note</span>
+        </button>
+        <button class="card" id="futureLetterBtn">
+          <span class="card-emoji">🕯️</span>
+          <span class="card-title">Future Self</span>
+          <span class="card-sub">Seal a small note</span>
+        </button>
+        <button class="card" id="presenceBtn">
+          <span class="card-emoji">🌙</span>
+          <span class="card-title">Quiet Presence</span>
+          <span class="card-sub" id="presenceSub">Soft sound & dim glow</span>
+        </button>
+      </div>
+      <div class="note-box hidden" id="noteBox"></div>
+    </section>
+
+    <!-- MEMORY VIEW -->
+    <section id="view-memory" class="view">
+      <h2 class="section-title">Saved moments</h2>
+      <div class="memory-list" id="memoryList"></div>
+    </section>
+
+    <!-- SIMPLE CHECK-IN MODAL -->
+    <div class="sheet hidden" id="checkinSheet">
+      <div class="sheet-card">
+        <h3>How is your heart today?</h3>
+        <div class="mood-row">
+          <button class="mood" data-mood="Heavy">Heavy</button>
+          <button class="mood" data-mood="Quiet">Quiet</button>
+          <button class="mood" data-mood="Tender">Tender</button>
+          <button class="mood" data-mood="Tired">Tired</button>
+          <button class="mood" data-mood="Warm">Warm</button>
+        </div>
+        <textarea id="checkinNote" rows="2" placeholder="A few words, or leave it blank..."></textarea>
+        <div class="sheet-actions">
+          <button class="pill" id="closeCheckinBtn">Not now</button>
+          <button class="comfort-btn small" id="saveCheckinBtn">Keep this gently</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM NAV -->
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-view="nest">Nest</button>
+      <button class="nav-btn" data-view="rituals">Rituals</button>
+      <button class="nav-btn" data-view="memory">Notes</button>
+    </nav>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
